@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":37.17,"west":127.45,"north":37.18,"east":127.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10690199144",37.17525,127.45097,"","amenity/charging_station"],["way/631054660",37.17551,127.45486,"사우스스프링스CC","leisure/golf_course"]]}

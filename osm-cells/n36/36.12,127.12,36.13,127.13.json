@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.12,"west":127.12,"north":36.13,"east":127.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10250643429",36.1227,127.12379,"마산","natural/peak"],["node/9116454252",36.12905,127.12974,"논산 테슬라 슈퍼차저","amenity/charging_station"]]}

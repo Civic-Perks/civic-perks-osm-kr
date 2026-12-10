@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.34,"west":127.95,"north":36.35,"east":127.96},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/368878622",36.34162,127.95926,"모서우체국","amenity/post_office"],["node/368915992",36.34177,127.95811,"서울주유소","amenity/fuel"]]}

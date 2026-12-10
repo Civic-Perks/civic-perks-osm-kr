@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.52,"west":126.49,"north":33.53,"east":126.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5512662122",33.52013,126.49495,"","amenity/fast_food"],["way/375326311",33.52065,126.49711,"시마에스프레소","amenity/cafe"]]}

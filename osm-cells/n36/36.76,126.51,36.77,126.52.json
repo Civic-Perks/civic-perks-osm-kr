@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.76,"west":126.51,"north":36.77,"east":126.52},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1138001486",36.76198,126.51212,"동암초등학교","amenity/school"],["node/368780132",36.76373,126.51083,"동암보건진료소","healthcare/nurse"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.86,"west":127.1,"north":35.87,"east":127.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10693100402",35.86958,127.10739,"","amenity/fuel"],["node/8954095995",35.86979,127.10872,"송천동종점","highway/bus_stop"]]}

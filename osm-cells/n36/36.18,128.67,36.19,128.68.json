@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.18,"west":128.67,"north":36.19,"east":128.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4665472747",36.18396,128.67585,"군위 시내버스정류장","highway/bus_stop"],["way/472335907",36.1842,128.67645,"마을회관","amenity/townhall"]]}

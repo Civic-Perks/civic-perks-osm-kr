@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":37.03,"west":128.48,"north":37.04,"east":128.49},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1298936275",37.03231,128.48048,"구인사","landuse/religious"],["node/4249941492",37.03647,128.48074,"구인사공용정류장","amenity/bus_station"]]}

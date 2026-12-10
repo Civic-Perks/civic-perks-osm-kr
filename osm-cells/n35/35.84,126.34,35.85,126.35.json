@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.84,"west":126.34,"north":35.85,"east":126.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6340301469",35.84905,126.34935,"명도항","amenity/ferry_terminal"],["way/677115414",35.84913,126.34878,"","man_made/breakwater"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.5,"west":127.44,"north":36.51,"east":127.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10211641238",36.50118,127.44981,"정자","amenity/shelter"],["way/1173696118",36.50669,127.44467,"충북정신병원","healthcare/yes"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.98,"west":127.95,"north":35.99,"east":127.96},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/368860828",35.98011,127.95818,"칠불사","amenity/place_of_worship"],["node/368803679",35.98948,127.95889,"부항보건지소","healthcare/yes"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.84,"west":126.93,"north":35.85,"east":126.94},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1387554599",35.84625,126.93289,"","amenity/parking"],["node/11346561732",35.84807,126.93192,"소음방","highway/bus_stop"]]}

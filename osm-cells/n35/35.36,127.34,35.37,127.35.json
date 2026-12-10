@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.36,"west":127.34,"north":35.37,"east":127.35},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9888855608",35.36294,127.34226,"우라대삼거리","highway/traffic_signals"],["way/1383702813",35.36373,127.34288,"송동중학교","amenity/school"]]}

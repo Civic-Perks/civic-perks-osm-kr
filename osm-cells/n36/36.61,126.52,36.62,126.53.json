@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.61,"west":126.52,"north":36.62,"east":126.53},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5336523209",36.61312,126.52691,"신직교차로","highway/traffic_signals"],["node/368853047",36.61835,126.52577,"산직보건진료소","amenity/clinic"]]}

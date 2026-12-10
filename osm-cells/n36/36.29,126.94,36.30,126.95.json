@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.29,"west":126.94,"north":36.3,"east":126.95},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/368919906",36.29563,126.9427,"태성주유소","amenity/fuel"],["way/890073068",36.29783,126.94481,"부여변전소","power/substation"]]}

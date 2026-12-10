@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.52,"west":126.84,"north":35.53,"east":126.85},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7788516267",35.52367,126.84725,"정읍경찰서 과교파출소","amenity/police"],["way/654177867",35.52654,126.84621,"교암초등학교","amenity/school"]]}

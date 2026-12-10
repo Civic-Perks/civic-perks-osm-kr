@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":34.79,"west":128.46,"north":34.8,"east":128.47},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/860298080",34.79768,128.46364,"","public_transport/platform"],["node/8018088622",34.79772,128.46369,"문어포항","amenity/ferry_terminal"]]}

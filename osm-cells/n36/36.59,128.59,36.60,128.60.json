@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.59,"west":128.59,"north":36.6,"east":128.6},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5483768323",36.59051,128.59048,"","amenity/fuel"],["way/1382484570",36.59123,128.59806,"안동교도소","amenity/prison"]]}

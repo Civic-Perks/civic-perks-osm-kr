@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":34.63,"west":126.08,"north":34.64,"east":126.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5721802578",34.63522,126.08617,"기도선착장","amenity/ferry_terminal"],["way/22786307",34.63523,126.08451,"기도","natural/coastline"]]}

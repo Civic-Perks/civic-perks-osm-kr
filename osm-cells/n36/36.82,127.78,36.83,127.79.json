@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.82,"west":127.78,"north":36.83,"east":127.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/368853270",36.82706,127.78955,"알콜병원","amenity/hospital"],["way/893895766",36.82748,127.78643,"괴산변전소","power/substation"]]}

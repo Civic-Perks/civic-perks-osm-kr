@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.64,"west":127.1,"north":36.65,"east":127.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1009323144",36.64143,127.10787,"태성리 경로당","amenity/social_facility"],["node/9312609806",36.6419,127.10862,"태성리","highway/bus_stop"]]}

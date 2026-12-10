@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.42,"west":127.22,"north":35.43,"east":127.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4317260837",35.42345,127.22313,"평남정","amenity/shelter"],["way/1369811448",35.42576,127.22002,"","amenity/parking"]]}

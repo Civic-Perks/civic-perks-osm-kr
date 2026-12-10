@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.64,"west":127.11,"north":36.65,"east":127.12},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9312609813",36.64102,127.11401,"인풍리종점","highway/bus_stop"],["node/9312752584",36.64131,127.11389,"봉화사","amenity/place_of_worship"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.24,"west":128.03,"north":35.25,"east":128.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1295585537",35.2477,128.03486,"관적사","amenity/place_of_worship"],["node/9355291155",35.24999,128.03827,"관지","highway/bus_stop"]]}

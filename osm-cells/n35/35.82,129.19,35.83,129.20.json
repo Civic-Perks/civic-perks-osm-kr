@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.82,"west":129.19,"north":35.83,"east":129.2},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8617549931",35.82567,129.19012,"주차장","amenity/parking"],["node/13190740178",35.82627,129.19016,"서악.무열왕릉","highway/bus_stop"]]}

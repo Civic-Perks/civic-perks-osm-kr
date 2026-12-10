@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.81,"west":128.87,"north":35.82,"east":128.88},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/368840476",35.81044,128.87974,"도덕보건지소","amenity/hospital"],["way/1423284733",35.81821,128.87792,"소랏지","natural/water"]]}

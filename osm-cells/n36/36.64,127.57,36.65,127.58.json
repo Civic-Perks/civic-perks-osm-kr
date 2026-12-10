@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.64,"west":127.57,"north":36.65,"east":127.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10869873208",36.64099,127.57149,"식당","amenity/restaurant"],["node/10869750674",36.64136,127.57005,"요양원","amenity/social_facility"]]}

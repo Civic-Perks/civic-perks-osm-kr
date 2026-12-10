@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.04,"west":127.76,"north":35.05,"east":127.77},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4317260810",35.04546,127.76599,"쉼터","amenity/shelter"],["way/1360498218",35.04609,127.76665,"","amenity/parking"]]}

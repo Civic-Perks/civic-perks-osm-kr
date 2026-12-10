@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.59,"west":129.4,"north":35.6,"east":129.41},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10253424263",35.59245,129.40006,"정자","amenity/shelter"],["way/1268326064",35.59289,129.40211,"","aeroway/helipad"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.51,"west":126.85,"north":33.52,"east":126.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10694705442",33.51726,126.85142,"구좌충혼묘지","amenity/toilets"],["node/11338573229",33.51989,126.85971,"구좌보건지소","highway/bus_stop"]]}

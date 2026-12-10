@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.88,"west":129.05,"north":35.89,"east":129.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13270099666",35.88384,129.05412,"도계","highway/bus_stop"],["way/1339801772",35.88859,129.05446,"곤돌못","natural/water"]]}

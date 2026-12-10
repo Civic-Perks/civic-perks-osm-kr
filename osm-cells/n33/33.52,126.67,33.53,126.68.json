@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":33.52,"west":126.67,"north":33.53,"east":126.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11338571495",33.52532,126.67792,"신사동(종점)","highway/bus_stop"],["node/11338571496",33.52539,126.67802,"신사동(기점)","highway/bus_stop"]]}

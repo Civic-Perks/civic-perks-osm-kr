@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":36.87,"west":128.47,"north":36.88,"east":128.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1432502056",36.87247,128.4763,"도솔사","amenity/place_of_worship"],["node/9295726200",36.87322,128.47773,"옥동","highway/bus_stop"]]}

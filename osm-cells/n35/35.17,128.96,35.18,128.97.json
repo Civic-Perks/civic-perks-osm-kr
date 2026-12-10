@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":35.17,"west":128.96,"north":35.18,"east":128.97},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5019374609",35.17313,128.96026,"동방마을","highway/bus_stop"],["way/471355637",35.17612,128.96973,"P3","amenity/parking"]]}
